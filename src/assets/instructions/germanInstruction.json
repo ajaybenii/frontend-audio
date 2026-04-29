@@ -1,0 +1,72 @@
+{
+  "welcomeMessage": "Willkommen im Bewertungszentrum",
+  "loadingMessage": "Laden! Bitte warten…",
+  "assessmentInstructions1": [
+    "Sie müssen die Bewertung in einem Durchgang abschließen; der Fortschritt wird nicht gespeichert – verwenden Sie eine stabile Internetverbindung.",
+    "Wenn die Bewertung vorzeitig beendet wird, steht sie nicht erneut zur Verfügung und die Browsereinstellungen können verhindern, dass Ihre Antworten gespeichert werden."
+  ],
+  "assessmentInstructions2": [
+    "Suchen Sie sich ungestörte Zeit, um diese Bewertung sorgfältig abzuschließen.",
+    "Bei Fragen oder Bedenken kontaktieren Sie uns bitte unter support@edmyst.com."
+  ],
+  "proctoringInstructions": [
+    "Diese Bewertung wird beaufsichtigt, um eine faire und sichere Testumgebung zu gewährleisten.",
+    "Für die Aufsicht benötigen wir Zugriff auf Ihre Kamera, Ihr Mikrofon und Ihren Bildschirm für die Dauer der Bewertung. Bitte klicken Sie auf „Zulassen“, wenn Sie aufgefordert werden, den Zugriff zu gewähren.",
+    "Wenn Sie aufgefordert werden, den Bildschirm zu teilen, wählen Sie bitte die Freigabe des gesamten Bildschirms.",
+    "Diese Berechtigungen werden nur verwendet, um die Integrität des Tests zu überwachen und sicherzustellen, und nicht für andere Zwecke."
+  ],
+  "communicationInstruction": "Diese Bewertung kann erfordern, dass Sie ein kurzes Selfie-Video aufnehmen. Sorgen Sie für ausreichende Beleuchtung und einen aufgeräumten Hintergrund.",
+  "assessmentTime": [
+    "Diese Bewertung muss innerhalb von ",
+    "Minuten abgeschlossen werden.",
+    "Es kann 30 Minuten oder länger dauern, diese Bewertung abzuschließen."
+  ],
+  "terminationWarning": "Mir ist bewusst, dass ich die Bewertung nicht vorzeitig beenden kann und meine Antworten in einem solchen Fall möglicherweise nicht gespeichert werden.",
+  "consentMessage": "Ich stimme der KI-gestützten Analyse meiner Antworten zu und erlaube, dass Selfie-Videos und die daraus resultierende Analyse für Forschungszwecke verwendet werden.",
+  "deadlineMessage": "Diese Bewertung ist abgelaufen.",
+  "letsGoButton": "Los geht's",
+  "testButton": "Kamera und Mikrofon testen",
+  "nameLabel": "Name",
+  "DocumentLabel": "Regierungsamtlichen Ausweis hochladen",
+  "emailLabel": "E-Mail-Adresse",
+  "organizationLabel": "Bewertende Organisation",
+  "jobTitleLabel": "Berufsbezeichnung / Bewertungszweck",
+  "endDateLabel": "Enddatum der Bewertung",
+  "continueButton": "Weiter",
+  "nextButton": "Nächste",
+  "leaveAssesment": "Bewertung verlassen",
+  "leaveConfirmationMessage": "Wenn Sie diese Sitzung schließen, stimmen Sie zu, diese Bewertung zu beenden. Sie wird nicht mehr verfügbar sein, sobald sie beendet wurde. Außerdem können die Browsereinstellungen verhindern, dass Ihre Antworten gespeichert werden.",
+  "terminationConfirmationMessage": "Mir ist bewusst, dass meine Antworten möglicherweise nicht gespeichert werden, und ich stimme zu, diese Bewertung ohne Abschluss zu beenden.",
+  "cancelButton": "Abbrechen",
+  "leaveButton": "Verlassen",
+  "submitButton": "Diese Sitzung beenden",
+  "submittingMessage": "Übermittlung läuft",
+  "successPageHeader": "ERFOLG",
+  "successMessage": "Ihre Bewertung wurde erfolgreich übermittelt. Sie können nun diese Browsersitzung schließen, um die Bewertung zu beenden.",
+  "loaderTip": "Ihre Bewertung wird übermittelt, bitte warten.",
+  "responseOptions": [
+    "Trifft nicht auf mich zu",
+    "Trifft teilweise auf mich zu",
+    "Trifft auf mich zu"
+  ],
+  "networkErrorMessage": "Die Internetgeschwindigkeit ist zu langsam! Versuchen Sie eine andere Verbindung.",
+  "consentErrorMessage": "Bitte stellen Sie sicher, dass Sie das Zustimmungsfeld ausgewählt haben, bevor Sie fortfahren.",
+  "consentBox": "Bitte markieren Sie das Zustimmungsfeld.",
+  "somethingWrongMessage": "Etwas ist schiefgelaufen! Bitte versuchen Sie es später erneut.",
+  "loaderText": "Wird für Sie personalisiert...",
+  "cameraConfirmPopup": "Bestätigen Sie, dass Kamera und Mikrofon funktionsfähig sind",
+  "progressText": "Fortschritt",
+  "allowedLimit": "Sie können nur zum nächsten Abschnitt wechseln, nachdem Sie den vorherigen abgeschlossen haben.",
+  "start_assessment": "Bewertung starten",
+  "token_expired": "Token abgelaufen",
+  "files_supported": "Unterstützte Dateien: nur JPG",
+  "file_choose": "Datei auswählen",
+  "Next": "Weiter",
+  "next_button": "Klicken Sie auf Weiter, um fortzufahren...",
+  "play": "Aufnehmen und Abspielen",
+  "stop_recording": "Aufnahme stoppen",
+  "confirmation": "Ich bestätige, dass Kamera und Mikrofon für diese Bewertung verfügbar sind",
+  "witing_header": "Bewertung der Schreibfähigkeiten",
+  "word_count_limit": "Wortanzahl überschritten! Maximal erlaubte Wörter",
+  "word_count": "Wortanzahl"
+}

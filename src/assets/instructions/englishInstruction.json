@@ -1,0 +1,72 @@
+{
+  "welcomeMessage": "Welcome to Assessment Center",
+  "loadingMessage": "Loading! Please Wait…",
+  "assessmentInstructions1": [
+    "You are required to finish the assessment in one go; progress will not be saved - use a stable internet connection.",
+    "If the Assessment is terminated midway, it will not be available again and the browser settings may prevent your responses from being saved."
+  ],
+  "assessmentInstructions2": [
+    "Find uninterrupted time to complete this Assessment thoughtfully.",
+    "For any questions or concerns, please contact us at support@edmyst.com."
+  ],
+  "proctoringInstructions": [
+    "This assessment is proctored to maintain a fair and secure testing environment.",
+    "For proctoring, we require access to your camera, microphone, and screen for the duration of the assessment. Please click Allow when prompted to grant access to your camera and microphone.",
+    "When requested to share screen, please allow sharing of the Entire Screen.",
+    "These permissions will only be used to monitor and ensure the integrity of the test and will not be used for any other purposes."
+  ],
+  "communicationInstruction": "This assessment may require you to record a short selfie-video, ensure sufficient lighting and clutter-free background.",
+  "assessmentTime": [
+    "This Assessment has to be completed in within ",
+    "minutes.",
+    "It can take 30 minutes or more to complete this assessment."
+  ],
+  "terminationWarning": "I understand that I cannot terminate the Assessment midway and my responses may not be saved in such an event.",
+  "consentMessage": "I consent to AI-assisted analysis of my responses and allow any selfie video and resulting analysis to be used for research purposes.",
+  "deadlineMessage": "This assessment has expired.",
+  "letsGoButton": "Let's Go",
+  "testButton": "Test Camera and Microphone",
+  "nameLabel": "Name",
+  "DocumentLabel": "Upload Government-Issued ID Card",
+  "emailLabel": "Email Address",
+  "organizationLabel": "Assessing Organization",
+  "jobTitleLabel": "Job Title / Assessment Purpose",
+  "endDateLabel": "Assessment End Date",
+  "continueButton": "Continue",
+  "nextButton": "Next",
+  "leaveAssesment": "Leave Assessment",
+  "leaveConfirmationMessage": "By closing this session, you are agreeing to end this Assessment. It will not be available once it is terminated. Also the browser settings may prevent your responses to be saved.",
+  "terminationConfirmationMessage": "I understand that my responses may not be saved and I agree to end this Assessment without completing it.",
+  "cancelButton": "Cancel",
+  "leaveButton": "Leave",
+  "submitButton": "Finish this Session",
+  "submittingMessage": "Submitting",
+  "successPageHeader": "SUCCESS",
+  "successMessage": "Your assessment has been successfully submitted. You can now close this browser session to end the Assessment.",
+  "loaderTip": "Your assessment is being submitted, please wait.",
+  "responseOptions": [
+    "Not True for me",
+    "Somewhat true for me",
+    "True for me"
+  ],
+  "networkErrorMessage": "Internet speed is too slow! Try another connection.",
+  "consentErrorMessage": "Please ensure you have selected the consent box before proceeding.",
+  "consentBox": "Please check the consent box.",
+  "somethingWrongMessage": "Something went wrong! Please try again later",
+  "loaderText": "Personalizing for you...",
+  "cameraConfirmPopup": "Confirm camera and microphone are operational",
+  "progressText": "Progress",
+  "allowedLimit": "You will only be allowed to move to the next section after completing the previous section.",
+  "start_assessment": "Start Assessment",
+  "token_expired": "Token Expired",
+  "files_supported": "Files Supported: JPG only",
+  "file_choose": "Choose File",
+  "Next": "Next",
+  "next_button": "Click Next to continue...",
+  "play": "Record and Play",
+  "stop_recording": "Stop Recording",
+  "confirmation": "I confirm that the camera and microphone are available for this Assessment",
+  "witing_header":"Writing Skills Evaluation",
+  "word_count_limit":"Word count exceeded! Maximum allowed words",
+  "word_count": "Word count"
+}

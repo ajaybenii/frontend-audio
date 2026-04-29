@@ -1,0 +1,71 @@
+{
+    "welcomeMessage": "Benvenuto al Centro di Valutazione",
+    "loadingMessage": "Caricamento in corso! Attendere prego…",
+    "assessmentInstructions1": [
+      "È necessario completare la valutazione in un'unica sessione; i progressi non verranno salvati - utilizzare una connessione Internet stabile.",
+      "Se la valutazione viene interrotta a metà, non sarà più disponibile e le impostazioni del browser potrebbero impedire il salvataggio delle risposte.",
+      "Non aggiornare la pagina o tornare indietro."
+    ],
+    "assessmentInstructions2": [
+      "Trova un momento senza interruzioni per completare attentamente questa valutazione.",
+      "Per qualsiasi domanda o problema, contattaci a support@edmyst.com."
+    ],
+    "proctoringInstructions": [
+      "Questa valutazione è sorvegliata per garantire un ambiente equo e sicuro.",
+      "Per la sorveglianza, richiediamo l'accesso alla fotocamera, al microfono e allo schermo per tutta la durata della valutazione. Fare clic su Consenti quando richiesto.",
+      "Quando richiesto di condividere lo schermo, consentire la condivisione dell'intero schermo.",
+      "Queste autorizzazioni verranno utilizzate solo per monitorare e garantire l'integrità del test e non saranno utilizzate per altri scopi."
+    ],
+    "communicationInstruction": "Questa valutazione potrebbe richiedere la registrazione di un breve video selfie, assicurati di avere una buona illuminazione e uno sfondo ordinato.",
+    "assessmentTime": [
+      "Questa valutazione deve essere completata in ",
+      "minuti.",
+      "Può richiedere 30 minuti o più per essere completata."
+    ],
+    "terminationWarning": "Capisco che non posso interrompere la valutazione a metà e che le mie risposte potrebbero non essere salvate in tal caso.",
+    "consentMessage": "Acconsento all'analisi assistita da AI delle mie risposte e autorizzo l'uso di qualsiasi video selfie e della relativa analisi per scopi di ricerca.",
+    "deadlineMessage": "Questa valutazione è scaduta.",
+    "letsGoButton": "Iniziamo",
+    "testButton": "Test Fotocamera e Microfono",
+    "nameLabel": "Nome",
+    "DocumentLabel": "Carica Carta d'Identità Rilasciata dal Governo",
+    "emailLabel": "Indirizzo Email",
+    "organizationLabel": "Organizzazione Valutante",
+    "jobTitleLabel": "Titolo di Lavoro / Scopo della Valutazione",
+    "endDateLabel": "Data di Fine della Valutazione",
+    "continueButton": "Continua",
+    "nextButton": "Avanti",
+    "leaveAssesment": "Lascia la Valutazione",
+    "leaveConfirmationMessage": "Chiudendo questa sessione, accetti di terminare questa valutazione. Non sarà più disponibile una volta terminata. Inoltre, le impostazioni del browser potrebbero impedire il salvataggio delle risposte.",
+    "terminationConfirmationMessage": "Capisco che le mie risposte potrebbero non essere salvate e accetto di terminare questa valutazione senza completarla.",
+    "cancelButton": "Annulla",
+    "leaveButton": "Esci",
+    "submitButton": "Termina la Sessione",
+    "submittingMessage": "Invio in corso",
+    "successPageHeader": "SUCCESSO",
+    "successMessage": "La tua valutazione è stata inviata con successo. Puoi ora chiudere questa sessione del browser per terminare la valutazione.",
+    "loaderTip": "Invio della valutazione in corso, attendere prego.",
+    "responseOptions": [
+      "Non è vero per me",
+      "Parzialmente vero per me",
+      "Vero per me"
+    ],
+    "networkErrorMessage": "La velocità di Internet è troppo lenta! Prova un'altra connessione.",
+    "consentErrorMessage": "Assicurati di aver selezionato la casella del consenso prima di procedere.",
+    "consentBox": "Si prega di selezionare la casella del consenso.",
+    "somethingWrongMessage": "Qualcosa è andato storto! Riprova più tardi",
+    "loaderText": "Personalizzazione in corso...",
+    "cameraConfirmPopup": "Conferma che fotocamera e microfono siano funzionanti",
+    "progressText": "Progresso",
+    "allowedLimit": "Potrai passare alla sezione successiva solo dopo aver completato quella precedente.",
+    "start_assessment": "Inizia la Valutazione",
+    "token_expired": "Token Scaduto",
+    "files_supported": "File supportati: solo JPG",
+    "file_choose": "Scegli File",
+    "Next": "Avanti",
+    "next_button": "Clicca Avanti per continuare...",
+    "play": "Registra e Riproduci",
+    "stop_recording": "Interrompi la Registrazione",
+    "confirmation": "Confermo che fotocamera e microfono sono disponibili per questa valutazione"
+  }
+  
